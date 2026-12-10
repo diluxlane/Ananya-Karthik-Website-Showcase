@@ -1,6 +1,6 @@
 # Ananya & Karthik — A Beautiful Beginning
 
-A wedding invitation built as a scroll-controlled web film, adapted by Zyberlane. Inspired by Gireesh Kumar Reddy.
+A wedding invitation concept project built as a scroll-controlled web film, adapted by Zyberlane. Inspired by Gireesh Kumar Reddy.
 
 **Live demo:** https://ananya-karthik-website-zyberlane.vercel.app
 
